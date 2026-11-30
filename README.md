@@ -45,11 +45,11 @@ Record counts (reported in the manuscript as an adapted PRISMA 2020 flow diagram
 
 | Stage | Records |
 |---|---|
-| Identified in PubMed, IEEE Xplore, and Scopus | 419 |
-| Duplicates removed | 75 |
-| Remaining after duplicate removal | 344 |
+| Identified in PubMed, IEEE Xplore, and Scopus | 427 |
+| Duplicates removed | 77 |
+| Remaining after duplicate removal | 350 |
 | Full text not retrieved | 9 |
-| Excluded under criteria R1–R5 (abstract and/or full-text screening) | 263 |
+| Excluded under criteria R1–R5 (abstract and/or full-text screening) | 269 |
 | **Included in the review** | **72** |
 
 Included publications were categorised by type of biosignal (ECG, EMG, EEG, EOG, SpO2, respiration, blood pressure, body temperature, speech), area of interest (stress, muscle strain, respiration, ergonomics, kinematics, mental strain, etc.), and goals and results (measurement system, device, novel approach, methodology analysis, etc.).
