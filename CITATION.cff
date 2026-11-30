@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below. The reference to the published article will be added once it is available."
+type: dataset
+title: "Supplementary materials for: Biosignals in Occupational Health: A Systematic Review of Monitoring, Analysis, and Artificial Intelligence-Related Techniques"
+abstract: "Search strategy, selection criteria, record counts, and study-level descriptive appraisal (Supplementary Table S1) of the 72 publications included in a systematic review of biosignals in occupational health."
+authors:
+  - family-names: "Vilimkova Kahankova"
+    given-names: "Radana"
+    affiliation: "Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB–Technical University of Ostrava, Czechia"
+  - family-names: "Ladrova"
+    given-names: "Martina"
+    affiliation: "Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB–Technical University of Ostrava, Czechia"
+  - family-names: "Barnova"
+    given-names: "Katerina"
+    affiliation: "Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB–Technical University of Ostrava, Czechia"
+  - family-names: "Magiera"
+    given-names: "Michal"
+    affiliation: "Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB–Technical University of Ostrava, Czechia"
+  - family-names: "Martinek"
+    given-names: "Radek"
+    affiliation: "Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB–Technical University of Ostrava, Czechia"
+  - family-names: "Vilimek"
+    given-names: "Dominik"
+    email: "dominik.vilimek@vsb.cz"
+    affiliation: "Department of Cybernetics and Biomedical Engineering, Faculty of Electrical Engineering and Computer Science, VSB–Technical University of Ostrava, Czechia"
+keywords:
+  - occupational health
+  - occupational diseases
+  - biosignals
+  - signal processing
+  - artificial intelligence
+  - systematic review
+license: CC-BY-4.0
